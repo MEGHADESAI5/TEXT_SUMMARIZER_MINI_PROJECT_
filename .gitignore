@@ -1,0 +1,14 @@
+@"
+__pycache__/
+*.pyc
+
+checkpoint_epoch_1/
+checkpoint_epoch_2/
+checkpoint_epoch_3/
+results/
+saved_summary_model/
+
+*.safetensors
+*.bin
+*.pt
+"@ | Out-File -Encoding ASCII .gitignore
